@@ -1,0 +1,39 @@
+From: "Helpdesk Simulasi" <helpdesk@portal-verifikasi.example>
+To: analis@example.test
+Subject: Simulasi verifikasi akun
+Date: Thu, 10 Dec 2026 02:15:00 +0000
+Message-ID: <simulasi-001@portal-verifikasi.example>
+Return-Path: <bounce@portal-verifikasi.example>
+Received: from relay.portal-verifikasi.example (relay.portal-verifikasi.example [192.0.2.44]) by mx.example.test with ESMTP; Thu, 10 Dec 2026 02:15:00 +0000
+Authentication-Results: mx.example.test; spf=fail smtp.mailfrom=portal-verifikasi.example; dkim=none; dmarc=fail header.from=portal-verifikasi.example
+X-Simulation: synthetic headers for forensic training
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="DEMO_BOUNDARY"
+
+--DEMO_BOUNDARY
+Content-Type: text/plain; charset=utf-8
+
+SIMULASI AKADEMIK. Tautan fiktif: https://portal-verifikasi.example/login
+Tidak ada formulir atau layanan aktif.
+--DEMO_BOUNDARY
+Content-Type: image/png
+Content-Disposition: attachment; filename="lampiran.png"
+Content-Transfer-Encoding: base64
+
+iVBORw0KGgoAAAANSUhEUgAAAEAAAAAgCAIAAAAt/+nTAAADHUlEQVR4nGMwiapbcuKdkEVM07Iz
+H8SsElpWnfsiYZfUsebSd1mH9K6NV37LuWb0bbrxR9ktZ8L2W4wq3nlTd9xj1vQpnrbnAZtWYMns
+fU849YMr5hx6zmMQVrXgyGs+04i6xSffCJvFNC479VHEOq5l5flPkjbJbWsvfJdyTOled+WnvFNG
+z+ZrfxTcsiZuuf1P1SNv8s47zGo+hdN2PWTR8i+due8xh05Q+ZwDz7gMQqrnHXnBZxRZs/j4WwGz
+6IYlp9+LWsQ1rzzzWdwmsW3VRYYv0vapHesu/ZBxSu/ZcO2Xgkt2/5Yb/5U8ciZvv8Og7lU4Zfd9
+Fk3/opl7HrPrBJbPPviESz+kYt6hFzzG4TULjr8SMImuX3LynZBlTPPys+AAWH3+i4R9Uueay8AA
+SOvecOW3vEtm36abf5TdcyZuuw0MgHxoAEyHBMCs/U849IIq5hx+zgsJAH7TiPpFwAAwBwbAaWAA
+xLeuAAdA+5qL36UcUrrWX/khBwyATdf/AgNgAsOWW/9VPfMm7bzDpO5TOH33A1AIzNj3iBMYAnMP
+gkKgaj4oBCJqFh97K2Ae3bjk9DsRy7gmYAiI2SS0rb7wRco+pXP95R+ywADYeO23gmtW/5ab/5Q9
+cidtv8Oo5l0wdRcwAPyKZ+x9BAyAstkHngIDoHLe4Re8RuE1C4+9FjCNAgWAsEVs0/IzH8WsE1pX
+nf8iaZfcsfbSdxlHYABc/QUKgM03/iqBA4BB1St/ys57zBq+RdP3PGTTDmAoBYYAp15wxVxgEjAM
+q15w9BW/SWTd4hNvhcAh8EHUKr5l5bnPErZJwBD4Ju2QCgyBn3LOGb2brv9RdMuesPXWfxXPvMk7
+7oICYNruB6xa/iWgJKALTAIHn3EbhAID4CWfcUTtouNvBIFJYOmp98AAaF5x9hMoCay+8BUUAOvI
+DwAGSkNgoAOAgdIQGOgAYBjoJDCaBwY6CYzmgYFOAqN5YKCTwGgeGOgkMJoHBjoJjOaBgU4Co3lg
+oJPAaB4Y6CQwmgcGOgmM5oGBTgKjeWCgk8BoHhjoJDDi8wAAPzX0dgtWr+EAAAAASUVORK5CYII=
+
+--DEMO_BOUNDARY--
