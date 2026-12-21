@@ -1,0 +1,44 @@
+[
+  {
+    "file": "Cookies",
+    "size": 8192,
+    "md5": "b2d02ec59a0c1d18ae1a9e8d6a36eb8a",
+    "sha256": "246ac693cb84d3c3c462a0232933eaf9fb278d61a3a7245daa4905866085f0ed"
+  },
+  {
+    "file": "email.eml",
+    "size": 2212,
+    "md5": "53b01d7ced6908eccc54603b0d000b1e",
+    "sha256": "35fec5da7bdb3ce43e6d2c15c999c011f134e343355da02336ba424093d67f70"
+  },
+  {
+    "file": "History",
+    "size": 8192,
+    "md5": "178882e497c3784b6832fba453a95f0e",
+    "sha256": "e7f25dbf8d6d9d7db91d6df6a4b3cd635eb5a2573f41ea10fa23d1a9d23d6a8a"
+  },
+  {
+    "file": "lampiran.png",
+    "size": 854,
+    "md5": "5691e9034061f112597768de43ac0085",
+    "sha256": "7670395314c8451bb237ee4f9f5a390b4e02141fb20e568fe02605c47f95bd9b"
+  },
+  {
+    "file": "Login Data",
+    "size": 8192,
+    "md5": "c1c9e73f0234844e131a1dd00cfe7c25",
+    "sha256": "8367e454ef5396d38ce90edb62433e909b00fe4db952658eff0cc9fccaf0d61d"
+  },
+  {
+    "file": "metadata_simulasi.json",
+    "size": 509,
+    "md5": "8d8a0b75b4028a4bcf82c4d358a712c7",
+    "sha256": "f906d1ad07d7573d249d3d754da13384e829b1d7421a0b88b198db6508189931"
+  },
+  {
+    "file": "Web Data",
+    "size": 8192,
+    "md5": "32d80faa21d3515018a2e2d62cd37ad4",
+    "sha256": "eeb2f0dce1e84f2e45caa929e2d3c6a0077821561c076821c6ab9e5b7208da0b"
+  }
+]
